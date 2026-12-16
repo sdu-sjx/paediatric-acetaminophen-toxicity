@@ -1,0 +1,92 @@
+database,series,denominator,role,p,d,q,P,D,Q,period,drift,transform
+NEDS,"Age-standardised (0-12, 13-15, 16-17)",Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,Aged 0-9 years,All-encounter,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 0-9 years,Population,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 10-12 years,All-encounter,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 10-12 years,Population,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 13-15 years,All-encounter,final,1,0,3,0,1,1,12,1,identity
+NEDS,Aged 13-15 years,Population,final,0,0,2,2,1,0,12,1,identity
+NEDS,Aged 16-17 years,All-encounter,final,1,0,0,1,1,0,12,0,identity
+NEDS,Aged 16-17 years,Population,final,1,0,0,1,1,0,12,1,identity
+NEDS,Aged 18-24 years,All-encounter,final,0,0,0,2,1,0,12,1,identity
+NEDS,Aged 18-24 years,Population,final,0,0,0,0,1,0,12,0,identity
+NEDS,Aged 25-44 years,All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,Aged 25-44 years,Population,final,0,0,0,0,1,1,12,1,identity
+NEDS,Aged 45-64 years,All-encounter,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 45-64 years,Population,final,0,0,0,1,1,0,12,1,identity
+NEDS,Aged 65-84 years,All-encounter,final,4,0,0,0,1,0,12,0,identity
+NEDS,Aged 65-84 years,Population,final,0,0,1,2,1,0,12,1,identity
+NEDS,Aged 85+ years,All-encounter,final,0,0,0,1,1,0,12,0,identity
+NEDS,Aged 85+ years,Population,final,0,0,0,1,1,0,12,0,identity
+NEDS,All-cause encounter volume per population,Population,final,0,0,0,1,1,0,12,0,identity
+NEDS,"Any diagnosis position, X1-X4A",All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,"Any diagnosis position, X1-X4A",All-encounter,historical comparator,1,0,0,1,1,0,12,0,identity
+NEDS,"Any diagnosis position, X1-X4A",Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,"Any diagnosis position, X1-X4A",Population,historical comparator,0,0,2,1,1,0,12,0,identity
+NEDS,Female,All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,Female,Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,"First 5 diagnosis positions, X1-X5A",All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,"First 5 diagnosis positions, X1-X5A",Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,First-listed poisoning,All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,First-listed poisoning,Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,Intentional self-harm,All-encounter,final,1,0,0,1,1,0,12,0,identity
+NEDS,Intentional self-harm,Population,final,0,0,0,2,1,0,12,0,identity
+NEDS,Male,All-encounter,final,0,0,0,0,1,1,12,0,identity
+NEDS,Male,Population,final,1,0,0,1,1,0,12,1,identity
+NEDS,No other drug poisoning coded,All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,No other drug poisoning coded,Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,"Overall, aged 0-17 years",All-encounter,final,1,0,0,0,1,1,12,0,identity
+NEDS,"Overall, aged 0-17 years",Population,final,1,0,0,1,1,0,12,0,identity
+NEDS,Residual intent (separate model),All-encounter,final,0,0,0,0,1,0,12,0,identity
+NEDS,Residual intent (separate model),Population,final,0,0,0,1,1,0,12,0,identity
+NEDS,Self-harm or undetermined; allow X1,All-encounter,final,1,0,0,1,1,0,12,0,identity
+NEDS,Self-harm or undetermined; allow X1,Population,final,0,0,0,2,1,0,12,0,identity
+NEDS,Self-harm or undetermined; exclude X1,All-encounter,final,1,0,0,1,1,0,12,0,identity
+NEDS,Self-harm or undetermined; exclude X1,Population,final,0,0,0,2,1,0,12,0,identity
+NEDS,Unintentional poisoning,All-encounter,final,0,0,0,1,1,0,12,1,identity
+NEDS,Unintentional poisoning,Population,final,0,0,1,1,1,0,12,1,identity
+NIS,"Age-standardised (0-12, 13-15, 16-17)",Population,final,0,0,0,1,1,0,12,1,identity
+NIS,Aged 10-12 years,All-encounter,final,0,1,2,2,0,0,12,1,log1p
+NIS,Aged 10-12 years,Population,final,2,0,2,1,1,0,12,1,boxcox_0.25
+NIS,Aged 13-15 years,All-encounter,final,0,0,1,1,1,0,12,1,identity
+NIS,Aged 13-15 years,Population,final,0,0,1,1,1,0,12,1,identity
+NIS,Aged 16-17 years,All-encounter,final,0,0,3,0,1,1,12,1,identity
+NIS,Aged 16-17 years,Population,final,0,0,3,0,1,1,12,1,identity
+NIS,Aged 18-24 years,All-encounter,final,0,0,0,2,1,0,12,1,identity
+NIS,Aged 18-24 years,Population,final,0,0,0,0,1,0,12,0,identity
+NIS,Aged 25-44 years,All-encounter,final,0,0,0,2,1,0,12,1,identity
+NIS,Aged 25-44 years,Population,final,0,0,0,2,1,0,12,1,identity
+NIS,Aged 45-64 years,All-encounter,final,0,0,0,0,1,1,12,0,identity
+NIS,Aged 45-64 years,Population,final,0,0,1,1,1,0,12,1,identity
+NIS,Aged 65-84 years,All-encounter,final,0,0,0,0,1,1,12,0,identity
+NIS,Aged 65-84 years,Population,final,0,0,0,0,1,1,12,0,identity
+NIS,Aged 85+ years,All-encounter,final,0,0,0,1,1,0,12,0,identity
+NIS,Aged 85+ years,Population,final,0,0,0,1,1,0,12,0,identity
+NIS,All-cause encounter volume per population,Population,final,1,0,0,0,1,0,12,0,identity
+NIS,"Any diagnosis position, X1-X4A",All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,"Any diagnosis position, X1-X4A",All-encounter,historical comparator,0,0,0,0,1,1,12,1,identity
+NIS,"Any diagnosis position, X1-X4A",Population,final,0,0,0,1,1,0,12,1,identity
+NIS,"Any diagnosis position, X1-X4A",Population,historical comparator,0,0,0,1,1,0,12,0,identity
+NIS,Exclude in-hospital live births,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,Female,All-encounter,final,2,0,0,0,1,1,12,1,identity
+NIS,Female,Population,final,5,0,0,0,1,1,12,0,identity
+NIS,"First 5 diagnosis positions, X1-X5A",All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,"First 5 diagnosis positions, X1-X5A",Population,final,0,0,0,1,1,0,12,1,identity
+NIS,First-listed poisoning,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,First-listed poisoning,Population,final,0,0,0,1,1,0,12,1,identity
+NIS,Intentional self-harm,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,Intentional self-harm,Population,final,0,0,0,0,1,1,12,1,identity
+NIS,Male,All-encounter,final,0,0,0,2,1,0,12,1,identity
+NIS,Male,Population,final,0,0,0,2,1,0,12,1,identity
+NIS,No other drug poisoning coded,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,No other drug poisoning coded,Population,final,0,0,0,1,1,0,12,1,identity
+NIS,"Overall, aged 0-17 years",All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,"Overall, aged 0-17 years",Population,final,0,0,0,1,1,0,12,1,identity
+NIS,Residual intent (separate model),All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,Residual intent (separate model),Population,final,0,0,0,1,1,0,12,1,identity
+NIS,Self-harm or undetermined; allow X1,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,Self-harm or undetermined; allow X1,Population,final,0,0,0,0,1,1,12,1,identity
+NIS,Self-harm or undetermined; exclude X1,All-encounter,final,0,0,0,0,1,1,12,1,identity
+NIS,Self-harm or undetermined; exclude X1,Population,final,0,0,0,0,1,1,12,1,identity
+NIS,Unintentional poisoning,All-encounter,final,0,0,0,2,1,0,12,0,identity
+NIS,Unintentional poisoning,Population,final,0,0,0,2,1,0,12,0,identity
